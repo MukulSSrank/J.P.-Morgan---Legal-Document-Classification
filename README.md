@@ -22,10 +22,15 @@ The project was aligned with **strategic automation and efficiency goals** of J.
 
 ---
 
-## 📌 Tech Stack
-- **Machine Learning (Classification models)**  
-- **NLP (Text preprocessing, feature engineering)**  
-- **Python (Pandas, Scikit-learn, NLP libraries)**  
+## ## 📌 Methodology
+- Followed the **CRISP-DM framework**:
+  1. Business Understanding  
+  2. Data Understanding  
+  3. Data Preparation  
+  4. Modeling (conceptual framework)  
+  5. Evaluation  
+  6. Deployment (automation strategy)
+ 
 
 ---
 
